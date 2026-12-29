@@ -38,6 +38,11 @@ OpenSUSE:
 sudo zypper in binutils wget curl git python3-pip python3-requests python3-keyring python3-gobject-Gdk libhandy-devel libappindicator3-1 typelib-1_0-AppIndicator3-0_1 imobiledevice-tools libdns_sd libnotify-devel psmisc
 ```
 
+Solus:
+```
+sudo eopkg install binutils python3 pip python-requests python-keyring git libayatana-appindicator usbmuxd libimobiledevice libimobiledevice-devel wget curl avahi unzip usbutils psmisc libhandy
+```
+
 ### Running althea
 
 Once the dependencies are installed, run the following commands:
